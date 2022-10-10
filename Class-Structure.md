@@ -1,3 +1,7 @@
+# Interface List
+## Piece
+- boolean isValidMove(int[] pos1, int[] pos2)
+- String[] getValidMoves(String currentPos)
 # Class List
 ## Player
 ### Instance variables
