@@ -4,6 +4,9 @@
 - String[] getValidMoves(String currentPos)
 # Class List
 ## Player
+### Static variables
+- Player player1 - private
+- Player player2 - private
 ### Instance variables
 - String displayName
 - Piece[] ownedPieces
@@ -15,6 +18,10 @@
 ### Static methods
 - void printPlayer1Board(Piece[][] board) - private
 - void printPlayer2Board(Piece[][] board) - private
+- void createPlayer1()
+- void createPlayer2()
+- Player getPlayer1()
+- Player getPlayer2()
 ## Board
 ### Instance variables
 - Piece[][] board
