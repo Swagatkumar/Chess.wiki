@@ -18,8 +18,8 @@
 ### Static methods
 - void printPlayer1Board(Piece[][] board) - private
 - void printPlayer2Board(Piece[][] board) - private
-- void createPlayer1()
-- void createPlayer2()
+- void createPlayer1(String name)
+- void createPlayer2(String name)
 - Player getPlayer1()
 - Player getPlayer2()
 ## Board
